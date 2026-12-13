@@ -1,0 +1,26 @@
+# KiCad lock files
+~*.lck
+*.lck
+
+# KiCad local UI state (changes on every open)
+*.kicad_prl
+
+# KiCad backups and autosaves
+*.bak
+*-backups/
+_autosave-*
+*.kicad_pcb-bak
+*.kicad_sch-bak
+
+# KiCad caches
+fp-info-cache
+*-cache.lib
+*.kicad_prl
+
+# Editor clutter
+.history/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
